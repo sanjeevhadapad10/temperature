@@ -9,8 +9,13 @@ else:
     status = "Hot"
 
 # Display the result
+temp_f = (temp_c * 9/5) + 32
+
+# Display the results
 print("Temperature:", temp_c, "°C")
 print("Status:", status)
+print("Temperature in Fahrenheit:", temp_f, "°F")
+
 
 
 
